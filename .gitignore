@@ -1,0 +1,11 @@
+# Dependency directories
+node_modules/
+
+# Build output
+out/
+
+# Environment variables
+.env
+
+# IDE files
+.vscode/
