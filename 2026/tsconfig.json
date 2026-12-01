@@ -1,0 +1,10 @@
+{
+    "compilerOptions": {
+        "target": "ES6",
+        "module": "commonjs",
+        "types": ["node"],
+        "outDir": "./out",
+        "strict": true,
+        "esModuleInterop": true
+    }
+}
