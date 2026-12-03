@@ -1,5 +1,6 @@
 import {part1 as dec1Part1, part2 as dec1Part2} from "./dec1";
 import {part1 as dec2Part1, part2 as dec2Part2} from "./dec2";
+import {part1 as dec3Part1, part2 as dec3Part2} from "./dec3";
 import yargs from "yargs";
 import { isNumber } from "lodash";
 import process from "process";
@@ -13,6 +14,10 @@ const puzzleDays: Record<number, DaySolution> = {
     2: {
         part1: dec2Part1,
         part2: dec2Part2
+    },
+    3: {
+        part1: dec3Part1,
+        part2: dec3Part2
     }
 }
 

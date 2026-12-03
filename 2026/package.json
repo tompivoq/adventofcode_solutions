@@ -4,8 +4,8 @@
     "main": "main.ts",
     "scripts": {
         "build": "tsc",
-        "start:test": "ts-node main.ts --day 2 --test",
-        "start:real": "ts-node main.ts --day 2"
+        "start:test": "ts-node main.ts --day 3 --test",
+        "start:real": "ts-node main.ts --day 3"
     },
     "devDependencies": {
         "@types/lodash": "^4.17.28",
